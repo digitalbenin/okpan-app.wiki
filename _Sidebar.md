@@ -14,12 +14,12 @@
 
 **Institutions** *(soon)*
 
+**Objects** *(soon)*
+
 **Import data and mapping** *(soon)*
 - Import data from an institution *(soon)*
 - Map your data to Ọkpan's fields *(soon)*
 - Import media *(soon)*
-
-**Objects** *(soon)*
 
 **Connections** *(soon)*
 

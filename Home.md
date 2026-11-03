@@ -26,8 +26,8 @@ Then follow the guide in order, or use the menu on the right to jump to what you
 2. **[Getting started](Getting-started)**: create, import or join a project
 3. **Basic notions and navigation**: the main ideas and words used in Ọkpan *(coming soon)*
 4. **Institutions** *(coming soon)*
-5. **Import data and mapping**: bring in records from an institution and match them to Ọkpan's fields *(coming soon)*
-6. **Objects** *(coming soon)*
+5. **Objects** *(coming soon)*
+6. **Import data and mapping**: bring in records from an institution and match them to Ọkpan's fields *(coming soon)*
 7. **Connections** *(coming soon)*
 8. **Publish your work** *(coming soon)*
 9. **Object fields** *(coming soon)*
