@@ -44,15 +44,15 @@ A window opens with two short steps. The first step is **Project details**.
 |---|---|---|
 | **Project title** | The name of your project. It is how you will find it in your list of projects. | Yes |
 | **Description** | One or two sentences about what the project is about and what it contains. | No |
-| **Default language** | The main language of your content. Ọkpan sets it to *English* to begin with. | Yes |
+| **Default language** | The main language of your content. Ọkpan sets it to *English* to begin with. You can't change it later, so choose carefully. | Yes |
 
 Fields marked with an asterisk (*) are required. The **Next** button only becomes active once these are filled in.
 
 ![Project details, filled in](images/create-project-03-project-details-filled.png)
 
-Click **Next**.
+> **About languages:** the default language can't be changed once the project is created. You can add other languages to your project later.
 
-<!-- TO CHECK: can the default language be changed later? Can content be added in other languages too? -->
+Click **Next**.
 
 ### 3. Choose sharing and security
 
@@ -63,20 +63,16 @@ The second step is **Sharing and security**. Here you decide who can work on the
 **Do you want to make a collaborative project?**
 
 - **Yes**: other people can join the project and work on it with you. This is the default.
-- **No**: the project is only for you, and the password options disappear.
+- **No**: the project is only for you, and the password options disappear. You can make it collaborative later.
 
 **Use password** (only for collaborative projects)
 
 - **Yes**: write a password in the **Password** box. People who want to join your project will need it. This is the default.
 - **No**: people can join without a password.
 
-<!-- TO CHECK: confirm the password is what people are asked for when they join, and whether it can be changed or recovered later. -->
-
-> **Tip:** Keep the password somewhere safe and share it only with people you want on the project.
+> **Tip:** Keep the password somewhere safe and share it only with people you want on the project. You can change or remove it later.
 
 To change something in the first step, click **Back**. When you are ready, click **Create**.
-
-The button changes to *Creating…* for a moment while Ọkpan sets up your project.
 
 ### 4. Your project is ready
 
@@ -90,8 +86,7 @@ From here you can:
 - **Import data**: bring in many objects at once from a file.
 - **Connection types**: set up the topics, ideas and media you want to link to your objects.
 
-> **Start with an institution.** Ọkpan recommends adding at least one institution first. **Import data** stays greyed out until you do.
-<!-- TO CHECK: confirm why Import data is disabled until an institution exists -->
+> **Start with an institution.** Ọkpan recommends adding at least one institution first. **Import data** stays greyed out until you do, because every object has to belong to an institution.
 
 ---
 
@@ -127,8 +122,13 @@ Click the project name at the top left to open this menu:
 Yes. Open the project menu and choose **Edit project info**.
 
 **I chose "No" for collaborative. Can I share the project later?**
-<!-- TO CHECK: answer once confirmed -->
-*To be confirmed.*
+Yes. A project can be made collaborative at any time. See [Share project](Share-project).
+
+**Can I change the default language later?**
+No. The default language is fixed when you create the project, but you can add other languages.
+
+**Can I change or remove the password?**
+Yes, you can change it or remove it later. See [Share project](Share-project).
 
 **How do other people join my project?**
 Send them the **project sharing ID** (from the project menu) and, if you set one, the password. They then follow the steps in [Join a project](Join-a-project).
