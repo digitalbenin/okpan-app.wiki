@@ -11,7 +11,7 @@ With Ọkpan you can import records of objects from any source, enrich them with
 ### What you can do with Ọkpan
 
 **Import any kind of data**
-Bring in records from spreadsheets, JSON files and museum database exports. Ọkpan adapts to the data you already have, even when it's incomplete or inconsistent. See [Import data and mapping](Import-data-and-mapping).
+Bring in records from spreadsheets and museum database exports, in CSV, TSV, Excel (XLSX), JSON or XML format. Ọkpan adapts to the data you already have, even when it's incomplete or inconsistent. See [Import data and mapping](Import-data-and-mapping).
 
 **Connections: situated knowledge, not fixed vocabularies**
 Standard classification systems are usually built without the knowledge of the communities objects come from. **Connections** let you attach Indigenous designations, oral histories and cultural context directly to an object: knowledge that doesn't need to fit into someone else's system to count. See [Connections](Connections).

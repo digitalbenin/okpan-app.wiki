@@ -102,7 +102,7 @@ Under each file you see its name and whether it is **Linked** to an object.
 You can:
 
 - **Search** the files.
-- **Import media**: add new files. See [Import data and mapping](Import-data-and-mapping).
+- **Import media**: add new files. See [Import media](Import-data-and-mapping#import-media).
 - Use the **all** menu to choose which files to show:
   - **all**: every file
   - **Linked**: only files already linked to an object
@@ -174,7 +174,7 @@ At the bottom of the template:
 - **Save template**: save your changes. Remember to do this before leaving the page.
 - **Delete template**: remove the template.
 
-Templates are usually created while you import data. See [Import data and mapping](Import-data-and-mapping) for the full explanation.
+Templates are usually created while you import data. See [Match your data](Import-data-and-mapping#3-match-your-data) for the full explanation.
 
 ### Data sources
 

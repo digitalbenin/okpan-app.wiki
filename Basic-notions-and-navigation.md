@@ -59,8 +59,8 @@ Quick actions to add new content to the project:
 
 - **Add institution**: add a new institution. See [Add an institution](Institutions#add-an-institution).
 - **Add object**: add a single object by hand. See [Add an object](Objects#add-an-object).
-- **Import data**: add many objects at once from a file. See [Import data and mapping](Import-data-and-mapping).
-- **Import media**: add images and other media files.
+- **Import data**: add many objects at once from a file. See [Import data from an institution](Import-data-and-mapping#import-data-from-an-institution).
+- **Import media**: add images and link them to their objects automatically. See [Import media](Import-data-and-mapping#import-media).
 
 ### Publish
 

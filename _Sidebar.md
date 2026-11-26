@@ -35,10 +35,12 @@
 - [Add media and connections](Objects#media)
 - [Source data](Objects#source-data)
 
-**Import data and mapping** *(soon)*
-- Import data from an institution *(soon)*
-- Map your data to Ọkpan's fields *(soon)*
-- Import media *(soon)*
+**Import data and mapping**
+- [What is importing?](Import-data-and-mapping#what-is-importing)
+- [Import data from an institution](Import-data-and-mapping#import-data-from-an-institution)
+- [Match your data (mapping)](Import-data-and-mapping#3-match-your-data)
+- [Choose the object identifier](Import-data-and-mapping#4-choose-your-object-identifier)
+- [Import media](Import-data-and-mapping#import-media)
 
 **Connections** *(soon)*
 
