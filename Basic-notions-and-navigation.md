@@ -51,7 +51,7 @@ The side menu on the left is divided into four groups.
 - **Overview**: the summary page of the project (see below).
 - **Institutions**: the museums, archives and libraries where objects are held. Each institution keeps its own objects, media and import settings together. See [Institutions](Institutions).
 - **Objects**: all the objects in your project, from every institution. You can search, sort and filter them. See [Objects](Objects).
-- **Connections**: the knowledge you link to objects, such as Indigenous designations, oral histories and cultural context. See [Connections](Connections).
+- **Connections**: the knowledge you link to objects, such as Indigenous designations, places or people. See [Connections](Connections).
 
 ### Add content
 

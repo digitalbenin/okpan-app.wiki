@@ -7,7 +7,7 @@ An **object** is one of the cultural items you are researching and documenting: 
 In Ọkpan:
 
 - **Every object belongs to an institution**: the museum, archive or library where it is held today. See [Institutions](Institutions).
-- **An object has information**, such as its identifier and a description, **images and other media**, and **connections** to knowledge such as Indigenous designations or oral histories.
+- **An object has information**, such as its identifier and a description, **images and other media**, and **connections** to knowledge such as Indigenous designations, places or people.
 - **An object has a status**: it starts as a **Draft** and becomes **Completed** when its information is ready.
 
 You can add objects one by one, or many at once by importing a file from an institution. See [Import data and mapping](Import-data-and-mapping).
@@ -182,7 +182,7 @@ You can also start from the image instead of the object. See [Link a media file 
 
 ### Object connections
 
-**Connections** link the object to knowledge that gives it meaning, such as its Edo designation, an oral history or a cultural context. See [Connections](Connections).
+**Connections** link the object to knowledge that gives it meaning, such as an Indigenous designation, a place or a person. See [Connections](Connections).
 
 ![The connections of an object](images/objects-11-connections.png)
 
