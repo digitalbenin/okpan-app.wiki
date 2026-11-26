@@ -101,7 +101,7 @@ The Overview gives you a quick picture of the whole project.
 The four cards at the top count what is in the project:
 
 - **Objects**: how many objects the project has. Underneath, you see what percentage of them are **completed**. Every object starts as a **Draft**. You mark it as completed when its information is ready. See [Objects](Objects).
-- **Media files**: how many images and other media files the project has. Underneath, Ọkpan tells you whether they are all linked to an object. In other parts of Ọkpan, media files are also called **assets**.
+- **Media files**: how many images and other media files the project has. Underneath, Ọkpan tells you whether they are all linked to an object. If some aren't, see [Link a media file to an object](Institutions#link-a-media-file-to-an-object). In other parts of Ọkpan, media files are also called **assets**.
 - **Institutions**: how many institutions the project has.
 - **Relations**: how many links there are between objects and connections.
   <!-- TO CHECK: confirm what "Relations" counts -->

@@ -44,7 +44,9 @@ You can add an institution from three places:
 - **Add institution** in the side menu, under *Add content*
 - the **Add institution** card on the Overview of a new, empty project
 
-A form opens. Fill in what you know:
+The **Add New Institution** form opens. Fill in what you know:
+
+![The Add New Institution form](images/institutions-08-add-institution.png)
 
 | Field | What to write | Required? |
 |---|---|---|
@@ -55,11 +57,9 @@ A form opens. Fill in what you know:
 | **Website** | The address of the institution's website. | No |
 | **Other links** | Any other useful links, for example to its online collection. Click **Add Link** to add one. | No |
 
-Click **Confirm** to save.
+Click **Confirm** to save, or **Back** to leave without saving.
 
 > **Several languages:** fields marked with a language code, such as **(en)** for English, can be written in more than one language. Use the language menu at the top right of the form (for example **English ▾**) to switch language and fill in the same fields in another language.
-
-<!-- TO CHECK: confirm the Add institution form has the same fields as the Edit form shown below -->
 
 ---
 
@@ -97,7 +97,9 @@ Tick the box in the top right corner of each object you want to work on. The sel
 
 This saves a lot of time when you need to make the same change to many objects, for example after an import.
 
-<!-- TO CHECK: does "Delete selected" ask for confirmation? -->
+When you click **Delete selected**, Ọkpan asks you to confirm and tells you how many objects will be deleted. Click **Confirm deletion** to go ahead, or **Cancel** to keep them. Deleted objects cannot be recovered.
+
+![Confirm the deletion of the selected objects](images/institutions-11-delete-objects.png)
 
 ### Media
 
@@ -111,10 +113,48 @@ You can:
 
 - **Search** the files.
 - **Import media**: add new files. See [Import data and mapping](Import-data-and-mapping).
-- Use the **all** menu to show only some files.
+- Use the **all** menu to choose which files to show:
+  - **all**: every file
+  - **Linked**: only files already linked to an object
+  - **Not linked**: only files not yet linked to an object. Useful to find images that still need to be matched.
+
+  ![The menu to show linked or not linked media](images/institutions-09-media-filter.png)
+
 - Switch between **grid** and **list** view.
 
-<!-- TO CHECK: what options does the "all" menu offer (e.g. linked / not linked)? -->
+#### Link a media file to an object
+
+Every image should be linked to the object it shows. Some files may end up **Not linked**, for example after an import. You can fix this by hand:
+
+1. In the **Media** tab, choose **Not linked** in the **all** menu to find the files that still need an object.
+2. Click a file to open it. The media page shows the image, its size and import date, and on the right, under **Linked objects**, the objects it is linked to.
+
+   ![A media file and its linked objects](images/institutions-12-media-page.png)
+
+3. Click **Link to object**. A window opens with the list of objects in your project.
+4. Use **Search objects** to find the right one, for example by its number, then click **Add** next to it. The button turns to **Added**. Each object also shows the media it already has, to help you choose.
+
+   ![Select the object to link](images/institutions-13-link-media-to-object.png)
+
+5. Click **Confirm**, then **Save**.
+
+If a file was linked to the wrong object, click **Unlink media** under that object and link it to the right one.
+
+#### Information about a media file
+
+Under the image, the media page shows the file's **size** and **import date**. Below that, under **Media metadata**, you can add information about the file itself:
+
+- **Description**: what the image shows.
+- **Copyright**: who owns the rights to the image and how it can be used.
+- **Author**: who took the photograph or made the image.
+
+![Media metadata](images/institutions-14-media-metadata.png)
+
+Like other fields marked **(en)**, these can be written in several languages: use the language menu on the right to switch. Click **Save** to keep your changes.
+
+To remove the file from the project, click **Delete media** at the bottom left.
+
+<!-- TO CHECK: can one media file be linked to more than one object? Does Unlink media need Save to take effect? -->
 
 ### Data mapping
 
@@ -130,11 +170,9 @@ The mapping is saved as a **template**, so you can reuse it every time you impor
   - Click **+** to choose a project field.
   - Click **×** on a project field to remove it.
   - Click the red **–** to remove the row.
-  - Tick the **ID** box for the field that identifies each record.
+  - Tick the **ID** box next to the field Ọkpan should use as the ID of each object, for example its inventory number.
 
 Templates are usually created while you import data. See [Import data and mapping](Import-data-and-mapping) for the full explanation.
-
-<!-- TO CHECK: confirm what the ID checkbox does -->
 
 ### Data sources
 
@@ -158,7 +196,17 @@ On the institution page, click **Edit institution** at the top right. The same f
 - Click **Back** to leave without saving.
 - Click **Delete** to remove the institution from the project.
 
-<!-- TO CHECK: what happens to the institution's objects, media and data sources when it is deleted? Is there a confirmation step? -->
+### Deleting an institution
+
+> **Be careful:** deleting an institution also permanently deletes **all its objects, media and data sources**. This cannot be undone.
+
+When you click **Delete**, Ọkpan asks you to confirm and tells you exactly how many objects, media items and data sources will be deleted.
+
+![Confirm deletion](images/institutions-10-confirm-deletion.png)
+
+To go ahead, type the institution's name exactly as it appears, then click **Confirm and delete**. Click **Cancel** to keep the institution.
+
+> **Want to keep some of the objects?** Move them to another institution before deleting: select them in the **Objects** tab and use **Change institution** (see [Work on several objects at once](#work-on-several-objects-at-once)). It's also a good idea to make a back-up of your project first. See [Project settings](Project-settings).
 
 ---
 

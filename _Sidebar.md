@@ -21,6 +21,7 @@
 - [The Institutions page](Institutions#the-institutions-page)
 - [Add an institution](Institutions#add-an-institution)
 - [The institution page](Institutions#the-institution-page)
+- [Link a media file to an object](Institutions#link-a-media-file-to-an-object)
 - [Edit or delete an institution](Institutions#edit-or-delete-an-institution)
 
 **Objects** *(soon)*
