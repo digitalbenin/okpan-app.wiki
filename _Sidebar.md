@@ -1,10 +1,8 @@
-**[Home](Home)**
-
 **Introduction**
-- [What is Ọkpan?](Introduction#what-is-ọkpan)
-- [About the project](Introduction#about-the-project)
-- [Where your data is stored](Introduction#where-your-data-is-stored-and-how-collaboration-works)
-- [Download and install](Introduction#download-and-install)
+- [What is Ọkpan?](Home#what-is-ọkpan)
+- [About the project](Home#about-the-project)
+- [Where your data is stored](Home#where-your-data-is-stored-and-how-collaboration-works)
+- [Download and install](Home#download-and-install)
 
 **Getting started**
 - [Create a new project](Getting-started#create-a-new-project)
