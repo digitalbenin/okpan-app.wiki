@@ -14,7 +14,7 @@ With Ọkpan you can:
 
 ## How to use this guide
 
-New to Ọkpan? Start with **[Getting started](Getting-started)**. It shows you how to create your first project.
+New to Ọkpan? Start with the **[Introduction](Introduction)** to understand what Ọkpan does and how to install it, then go to **[Getting started](Getting-started)** to create your first project.
 
 Then follow the guide in order, or use the menu on the right to jump to what you need. Each page explains one part of Ọkpan step by step, with screenshots.
 
@@ -22,7 +22,7 @@ Then follow the guide in order, or use the menu on the right to jump to what you
 
 ## Contents
 
-1. **Introduction**: what Ọkpan is and how collaboration works *(coming soon)*
+1. **[Introduction](Introduction)**: what Ọkpan is, where it comes from, how collaboration works, and how to install it
 2. **[Getting started](Getting-started)**: create, import or join a project
 3. **[Basic notions and navigation](Basic-notions-and-navigation)**: how a project is organised and where to find things
 4. **[Institutions](Institutions)**: the museums, archives and libraries where objects are held

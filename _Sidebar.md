@@ -1,8 +1,10 @@
 **[Home](Home)**
 
-**Introduction**
-- What is Ọkpan? *(soon)*
-- Where your data is stored *(soon)*
+**[Introduction](Introduction)**
+- [What is Ọkpan?](Introduction#what-is-ọkpan)
+- [About the project](Introduction#about-the-project)
+- [Where your data is stored](Introduction#where-your-data-is-stored-and-how-collaboration-works)
+- [Download and install](Introduction#download-and-install)
 
 **[Getting started](Getting-started)**
 - [Create a new project](Getting-started#create-a-new-project)

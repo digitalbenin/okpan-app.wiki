@@ -127,7 +127,7 @@ You can:
 Every image should be linked to the object it shows. Some files may end up **Not linked**, for example after an import. You can fix this by hand:
 
 1. In the **Media** tab, choose **Not linked** in the **all** menu to find the files that still need an object.
-2. Click a file to open it. The media page shows the image, its size and import date, and on the right, under **Linked objects**, the objects it is linked to.
+2. Click a file to open it. On the right of the media page, under **Linked objects**, you see the objects it is linked to.
 
    ![A media file and its linked objects](images/institutions-12-media-page.png)
 
@@ -138,7 +138,9 @@ Every image should be linked to the object it shows. Some files may end up **Not
 
 5. Click **Confirm**, then **Save**.
 
-If a file was linked to the wrong object, click **Unlink media** under that object and link it to the right one.
+A media file can be linked to **more than one object**, for example a photograph that shows several objects together.
+
+If a file was linked to the wrong object, click **Unlink media** under that object, then click **Save**. The change only takes effect once you save.
 
 #### Information about a media file
 
@@ -153,8 +155,6 @@ Under the image, the media page shows the file's **size** and **import date**. B
 Like other fields marked **(en)**, these can be written in several languages: use the language menu on the right to switch. Click **Save** to keep your changes.
 
 To remove the file from the project, click **Delete media** at the bottom left.
-
-<!-- TO CHECK: can one media file be linked to more than one object? Does Unlink media need Save to take effect? -->
 
 ### Data mapping
 
@@ -172,6 +172,14 @@ The mapping is saved as a **template**, so you can reuse it every time you impor
   - Click the red **–** to remove the row.
   - Tick the **ID** box next to the field Ọkpan should use as the ID of each object, for example its inventory number.
 
+At the bottom of the template:
+
+![Add field, Delete template and Save template](images/institutions-16-template-save.png)
+
+- **Add field**: add a new row, for a field that isn't in the list yet.
+- **Save template**: save your changes. Remember to do this before leaving the page.
+- **Delete template**: remove the template.
+
 Templates are usually created while you import data. See [Import data and mapping](Import-data-and-mapping) for the full explanation.
 
 ### Data sources
@@ -183,6 +191,30 @@ A list of the files you have imported for this institution.
 For each data source you see its **name**, the **date** it was imported and how many **objects** it contains. Click **import-data** to import a new file.
 
 This is useful to keep track of where your records come from, especially when you import data from an institution more than once.
+
+#### Describe a data source
+
+Click a data source to open it. Here you can record where the data comes from and how it was obtained, so that you and others can understand and cite it later.
+
+![A data source](images/institutions-15-data-source.png)
+
+Under **Data source info**:
+
+| Field | What to write | Required? |
+|---|---|---|
+| **Name** | A name that helps you recognise the file, for example *Metropolitan Museum Export*. | Yes |
+| **Method** | How the data was obtained, for example downloaded from the museum's website or received by email from the curator. | No |
+| **Notes** | Anything else worth knowing about this data. | No |
+| **Date** | When the data was obtained. | Yes |
+| **Language** | The language the data is written in. | No |
+| **Contact** | The person or office who provided the data. | No |
+| **Copyright** | Who owns the rights to the data and how it can be used. | No |
+
+On the right you see when the data source was **created** and **last edited**, and the list of all the **linked objects** that came from this file.
+
+Click **Save** to keep your changes, **Back** to leave without saving, or **Delete** to remove the data source.
+
+<!-- TO CHECK: are there more fields below Copyright? What happens to the linked objects when a data source is deleted? -->
 
 ---
 
