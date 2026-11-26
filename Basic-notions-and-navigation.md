@@ -8,10 +8,24 @@ The screenshots come from a project that is already full of data. To explore one
 
 The screen has four parts:
 
-1. **At the top:** the project name on the left, and the switch between **Data editor** and **Website preview** in the centre.
+1. **At the top:** the project name on the left, which opens the project menu, and the switch between **Data editor** and **Website preview** in the centre.
 2. **On the left:** the side menu, with everything you can do in the project.
 3. **In the middle:** the page you are working on. When you open a project, this is the **Overview**.
 4. **On the right of the Overview:** the **Recent activity** list.
+
+---
+
+## The project menu
+
+Click the **project name** at the top left to open the project menu:
+
+![The project menu](images/navigation-02-project-menu.png)
+
+- **All projects**: go back to the start screen and your list of projects.
+- **New project**: start another project. See [Create a new project](Getting-started#create-a-new-project).
+- **Edit project info**: change the details you entered when you created the project, such as the title and description.
+- **Get project sharing ID**: get the code other people need to join your project. See [Join a project](Getting-started#join-a-project).
+- **Delete project**: remove the project.
 
 ---
 
@@ -58,10 +72,21 @@ See [Publish your work](Publish-your-work).
 
 ### Settings
 
-- **Object fields**: the information each object can have. See [Object fields](Object-fields).
-- **Project settings**: general settings, sharing, export and back-ups. See [Project settings](Project-settings).
+Click **Object fields** or **Project settings** to open their options.
 
-Both have a small arrow (**›**) because they open a list of further options.
+**Object fields**: the information each object can have. See [Object fields](Object-fields).
+
+- **Mapping fields**: the standard fields Ọkpan uses to describe objects.
+- **Custom fields**: extra fields you add to describe your objects.
+
+<!-- TO CHECK: confirm the one-line descriptions of Mapping fields and Custom fields -->
+
+**Project settings**: settings for the whole project. See [Project settings](Project-settings).
+
+- **General settings**: the main settings of the project.
+- **Share project**: make the project collaborative, get the sharing ID and manage the password.
+- **Export project**: save the whole project as a file, for example to move it to another computer.
+- **Back-ups**: keep safety copies of your project.
 
 ---
 
@@ -101,20 +126,6 @@ Click a card to open the institution, or click **View all institutions** to see 
 A list of the latest changes made to the project: **who** did **what**, and **when**. For example, *"Giorgio created 170 objects in Metropolitan Museum of Art, 15 days ago"*.
 
 This is especially useful when you work with other people, because you can see what has changed since you last opened the project.
-
----
-
-## The project menu
-
-Click the **project name** at the top left to open the project menu:
-
-![The project menu](images/navigation-02-project-menu.png)
-
-- **All projects**: go back to the start screen and your list of projects.
-- **New project**: start another project. See [Create a new project](Getting-started#create-a-new-project).
-- **Edit project info**: change the details you entered when you created the project, such as the title and description.
-- **Get project sharing ID**: get the code other people need to join your project. See [Join a project](Getting-started#join-a-project).
-- **Delete project**: remove the project.
 
 ---
 

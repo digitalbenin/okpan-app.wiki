@@ -11,10 +11,10 @@
 - [Download a sample project](Getting-started#download-a-sample-project)
 
 **[Basic notions and navigation](Basic-notions-and-navigation)**
+- [The project menu](Basic-notions-and-navigation#the-project-menu)
 - [Data editor and Website preview](Basic-notions-and-navigation#data-editor-and-website-preview)
 - [The side menu](Basic-notions-and-navigation#the-side-menu)
 - [The Overview page](Basic-notions-and-navigation#the-overview-page)
-- [The project menu](Basic-notions-and-navigation#the-project-menu)
 
 **Institutions** *(soon)*
 
@@ -30,5 +30,11 @@
 **Publish your work** *(soon)*
 
 **Object fields** *(soon)*
+- Mapping fields *(soon)*
+- Custom fields *(soon)*
 
 **Project settings** *(soon)*
+- General settings *(soon)*
+- Share project *(soon)*
+- Export project *(soon)*
+- Back-ups *(soon)*
