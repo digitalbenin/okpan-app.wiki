@@ -1,0 +1,121 @@
+# Basic notions and navigation
+
+When you open a project, Ọkpan shows its **Overview** page. This page explains how the screen is organised and where to find things.
+
+The screenshots come from a project that is already full of data. To explore one yourself, see [Download a sample project](Getting-started#download-a-sample-project).
+
+![A project in Ọkpan](images/navigation-01-project-overview.png)
+
+The screen has four parts:
+
+1. **At the top:** the project name on the left, and the switch between **Data editor** and **Website preview** in the centre.
+2. **On the left:** the side menu, with everything you can do in the project.
+3. **In the middle:** the page you are working on. When you open a project, this is the **Overview**.
+4. **On the right of the Overview:** the **Recent activity** list.
+
+---
+
+## Data editor and Website preview
+
+The switch at the top of the screen lets you move between two views of the same project:
+
+- **Data editor**: where you work on your data. You add and edit institutions, objects and connections here. This is the view you use most of the time.
+- **Website preview**: shows how your data will look on the website Ọkpan builds from your project. Use it to check your work as visitors will see it.
+
+You can switch back and forth at any time. Nothing changes in your data when you do.
+
+---
+
+## The side menu
+
+The side menu on the left is divided into four groups.
+
+### Your content
+
+- **Overview**: the summary page of the project (see below).
+- **Institutions**: the museums, archives and libraries where objects are held. See [Institutions](Institutions).
+- **Objects**: all the objects in your project. See [Objects](Objects).
+- **Connections**: the knowledge you link to objects, such as Indigenous designations, oral histories and cultural context. See [Connections](Connections).
+
+### Add content
+
+Quick actions to add new content to the project:
+
+- **Add institution**: add a new institution.
+- **Add object**: add a single object by hand.
+- **Import data**: add many objects at once from a file. See [Import data and mapping](Import-data-and-mapping).
+- **Import media**: add images and other media files.
+
+### Publish
+
+Everything you need to share your work outside Ọkpan:
+
+- **Website settings**: choose how your website looks and what it shows.
+- **Export website**: save the website so it can be put online.
+- **Export data**: save your data as a file that others can reuse.
+
+See [Publish your work](Publish-your-work).
+
+### Settings
+
+- **Object fields**: the information each object can have. See [Object fields](Object-fields).
+- **Project settings**: general settings, sharing, export and back-ups. See [Project settings](Project-settings).
+
+Both have a small arrow (**›**) because they open a list of further options.
+
+---
+
+## The Overview page
+
+The Overview gives you a quick picture of the whole project.
+
+### The summary cards
+
+The four cards at the top count what is in the project:
+
+- **Objects**: how many objects the project has. Underneath, you see what percentage of them are **completed**. Every object starts as a **Draft**. You mark it as completed when its information is ready. See [Objects](Objects).
+- **Media files**: how many images and other media files the project has. Underneath, Ọkpan tells you whether they are all linked to an object. In other parts of Ọkpan, media files are also called **assets**.
+- **Institutions**: how many institutions the project has.
+- **Relations**: how many links there are between objects and connections.
+  <!-- TO CHECK: confirm what "Relations" counts -->
+
+### Recently edited objects
+
+The last objects you or your team worked on. Each card shows:
+
+- the object's images (use the arrows **‹ ›** to browse them)
+- its number or identifier
+- the institution it belongs to
+- its status: **Draft** or completed
+
+Click a card to open the object, or click **View all objects** to see the full list.
+
+### Recent institutions
+
+The institutions you worked on most recently. Each card shows the institution's name, its city and country, and how many objects and assets it holds.
+
+Click a card to open the institution, or click **View all institutions** to see them all.
+
+### Recent activity
+
+A list of the latest changes made to the project: **who** did **what**, and **when**. For example, *"Giorgio created 170 objects in Metropolitan Museum of Art, 15 days ago"*.
+
+This is especially useful when you work with other people, because you can see what has changed since you last opened the project.
+
+---
+
+## The project menu
+
+Click the **project name** at the top left to open the project menu:
+
+![The project menu](images/navigation-02-project-menu.png)
+
+- **All projects**: go back to the start screen and your list of projects.
+- **New project**: start another project. See [Create a new project](Getting-started#create-a-new-project).
+- **Edit project info**: change the details you entered when you created the project, such as the title and description.
+- **Get project sharing ID**: get the code other people need to join your project. See [Join a project](Getting-started#join-a-project).
+- **Delete project**: remove the project.
+
+---
+
+**Next step:** [Institutions](Institutions)

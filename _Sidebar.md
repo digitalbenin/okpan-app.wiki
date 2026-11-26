@@ -10,7 +10,11 @@
 - [Join a project](Getting-started#join-a-project)
 - [Download a sample project](Getting-started#download-a-sample-project)
 
-**Basic notions and navigation** *(soon)*
+**[Basic notions and navigation](Basic-notions-and-navigation)**
+- [Data editor and Website preview](Basic-notions-and-navigation#data-editor-and-website-preview)
+- [The side menu](Basic-notions-and-navigation#the-side-menu)
+- [The Overview page](Basic-notions-and-navigation#the-overview-page)
+- [The project menu](Basic-notions-and-navigation#the-project-menu)
 
 **Institutions** *(soon)*
 

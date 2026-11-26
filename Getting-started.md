@@ -105,27 +105,7 @@ From here you can:
 
 ### Finding your way around
 
-Now that the project is open, three areas of the screen are useful to know.
-
-- **The project name (top left).** Click it to open the project menu (see below).
-- **Data editor / Website preview (top centre).** Switch between working on your data and seeing how it will look on the website. See [Data editor vs Website preview](Data-editor-vs-Website-preview).
-- **The side menu (left).** All the main sections of the project:
-  - **Overview, Institutions, Objects, Connections**: browse what is in your project.
-  - **Add content**: add institutions and objects, or import data and media.
-  - **Publish**: website settings, export the website, export your data.
-  - **Settings**: object fields and project settings.
-
-#### The project menu
-
-Click the project name at the top left to open this menu:
-
-![The project menu](images/create-project-06-project-menu.png)
-
-- **All projects**: go back to the start screen and your list of projects.
-- **New project**: start another project.
-- **Edit project info**: change the details you entered when you created the project, such as the title and description.
-- **Get project sharing ID**: get the code other people need to join your project. See [Share project](Project-settings#share-project).
-- **Delete project**: remove the project.
+Now that your project is open, see [Basic notions and navigation](Basic-notions-and-navigation) for a tour of the screen: the side menu, the Overview page and the project menu.
 
 ---
 
@@ -216,4 +196,4 @@ Use it to explore how everything works, for example how objects are linked to in
 
 ---
 
-**Next step:** [Add institutions](Add-institutions)
+**Next step:** [Basic notions and navigation](Basic-notions-and-navigation)
