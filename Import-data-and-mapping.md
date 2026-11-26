@@ -38,9 +38,22 @@ Click the box to choose a file, or drag and drop it there.
 
 ![The file is loaded](images/import-02-file-loaded.png)
 
-> **JSON files:** JSON files often have a nested structure, with information inside other information. When you import a JSON file, Ọkpan adds an extra step to **flatten** it into simple columns before you match them.
+#### JSON and XML files: show Ọkpan where the objects are
 
-<!-- TO CHECK: add a screenshot and a short explanation of the JSON flattening step -->
+A CSV file is a simple table: one row per object. JSON and XML files are organised like a tree, with information grouped inside other information. For example, the list of objects may sit inside a group called *records*, and each object may contain smaller groups, such as its *dimensions* (height, width, depth) or a list of *images*.
+
+When you load a JSON or XML file, Ọkpan shows its tree structure and asks you to **select where the objects are stored**. The screenshots below show a JSON file; XML files work the same way.
+
+1. Look for the group that contains the list of objects. Ọkpan tells you how many items each group contains, for example **records – 5 items**.
+2. Click the round button next to it. At the top, Ọkpan confirms how many objects it found, for example **Selected objects: 5**.
+
+![Select where the objects are stored](images/import-02b-json-tree.png)
+
+To check you chose the right group, click **⊕** to open it and look inside one object. You should see the information about a single object: its identifier, its titles, its materials, and so on. Click **⊖** to close it again.
+
+![Looking inside one object](images/import-02c-json-object.png)
+
+When you click **Next**, Ọkpan turns each object into a row of simple columns, so you can match them like those of a CSV file. Information that was grouped gets a column name that shows where it came from, for example *dimensions/height/value* or *titles/0/value*.
 
 ### 2. Describe the data source
 
