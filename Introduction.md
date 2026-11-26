@@ -1,5 +1,7 @@
 # Introduction
 
+![Ọkpan: a tool for reconnecting dispersed collections](images/introduction-01-okpan.png)
+
 ## What is Ọkpan?
 
 **Ọkpan is a tool for reconnecting dispersed collections.**
