@@ -33,6 +33,8 @@ Click the **project name** at the top left to open the project menu:
 
 The switch at the top of the screen lets you move between two views of the same project:
 
+![The switch between Data editor and Website preview](images/navigation-03-data-editor-website-preview.png)
+
 - **Data editor**: where you work on your data. You add and edit institutions, objects and connections here. This is the view you use most of the time.
 - **Website preview**: shows how your data will look on the website Ọkpan builds from your project. Use it to check your work as visitors will see it.
 
