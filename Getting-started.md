@@ -135,12 +135,16 @@ Use this to open a project that was **created in Ọkpan and then exported** as 
 To learn how to save a project as a file, see [Export project](Project-settings#export-project).
 
 1. On the start screen, click **Import a project**.
-2. In the **Import from file** window, drag the project file into the grey box, or click **browse** to find it on your computer.
-3. Click **Import project**.
+2. In the **Import from file** window, drag the project file into the grey box, or click **browse** to find it on your computer. Ọkpan project files end in **.dctx**, for example *My Project.dctx*.
 
-![Import from file](images/import-project-01-import-from-file.png)
+   ![Import from file](images/import-project-01-import-from-file.png)
 
-The project is added to **Your projects** on the start screen.
+3. Ọkpan shows a summary of the file, so you can check it's the right one before importing: the project's name, when it was backed up, how many objects, institutions and assets it contains, and the file name.
+4. Click **Import project**. The button shows *Importing…* while Ọkpan opens the file. Large projects can take a little while.
+
+   ![The project file is ready to import](images/import-project-02-file-selected.png)
+
+When the import is finished, the project is added to **Your projects** on the start screen.
 
 ---
 
@@ -187,7 +191,7 @@ Ask the person who set up the server for these details.
 
 The best way to get to know Ọkpan is to look around a project that is already full of data.
 
-1. On the start screen, click **Download a sample project**. Ọkpan saves a sample project file to your computer. The project is already filled with data, so you can see how a complete project works.
+1. On the start screen, click **Download a sample project**. Ọkpan saves a sample project file (ending in **.dctx**) to your computer. The project is already filled with data, so you can see how a complete project works.
 2. Open the file with **Import a project**, following the steps in [Import a project](#import-a-project).
 
 The sample project is then added to **Your projects**.

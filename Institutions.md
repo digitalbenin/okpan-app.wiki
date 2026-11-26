@@ -79,27 +79,17 @@ You can:
 
 - **Search** the objects.
 - **Import data**: bring in many objects at once from a file. See [Import data and mapping](Import-data-and-mapping).
-- **Add object**: add a single object by hand. See [Objects](Objects).
+- **Add object**: add a single object by hand. See [Add an object](Objects#add-an-object).
 - Show only some objects with **All status** (for example, only drafts), **Sort** them, choose which information to show with **Select fields**, or narrow them down with **filters**.
 - Switch between a **grid** of cards and a **list** with the two buttons on the right.
 
+These tools work the same way as on the Objects page. See [The Objects page](Objects#the-objects-page).
+
 #### Work on several objects at once
 
-Tick the box in the top right corner of each object you want to work on. The selected objects get a green border, and a row of buttons appears above them:
+Tick the box on each object you want to work on. A row of buttons appears to change the status, change the institution, edit or delete all the selected objects at once. See [Work on several objects at once](Objects#work-on-several-objects-at-once).
 
 ![Several objects selected](images/institutions-07-objects-selected.png)
-
-- **Clear selection**: untick all the selected objects.
-- **Change institution**: move the selected objects to another institution.
-- **Change status**: mark the selected objects as **Draft** or **Completed** in one go.
-- **Edit selected**: change some information of all the selected objects at once.
-- **Delete selected**: remove the selected objects from the project.
-
-This saves a lot of time when you need to make the same change to many objects, for example after an import.
-
-When you click **Delete selected**, Ọkpan asks you to confirm and tells you how many objects will be deleted. Click **Confirm deletion** to go ahead, or **Cancel** to keep them. Deleted objects cannot be recovered.
-
-![Confirm the deletion of the selected objects](images/institutions-11-delete-objects.png)
 
 ### Media
 
@@ -142,6 +132,8 @@ A media file can be linked to **more than one object**, for example a photograph
 
 If a file was linked to the wrong object, click **Unlink media** under that object, then click **Save**. The change only takes effect once you save.
 
+You can also link images from the object itself. See [Media](Objects#media) on the object page.
+
 #### Information about a media file
 
 Under the image, the media page shows the file's **size** and **import date**. Below that, under **Media metadata**, you can add information about the file itself:
@@ -159,6 +151,8 @@ To remove the file from the project, click **Delete media** at the bottom left.
 ### Data mapping
 
 Every institution uses its own names for the information it records. One museum may call a field *title*, another *object name*. **Data mapping** tells Ọkpan how the fields in the institution's data match the fields of your project.
+
+For example, the Art Institute of Chicago's file stores the materials of each object in a field called *material_titles*. The mapping tells Ọkpan to put them in the project's **material** field.
 
 ![The Data mapping tab of an institution](images/institutions-04-data-mapping-tab.png)
 
@@ -238,7 +232,7 @@ When you click **Delete**, Ọkpan asks you to confirm and tells you exactly how
 
 To go ahead, type the institution's name exactly as it appears, then click **Confirm and delete**. Click **Cancel** to keep the institution.
 
-> **Want to keep some of the objects?** Move them to another institution before deleting: select them in the **Objects** tab and use **Change institution** (see [Work on several objects at once](#work-on-several-objects-at-once)). It's also a good idea to make a back-up of your project first. See [Project settings](Project-settings).
+> **Want to keep some of the objects?** Move them to another institution before deleting: select them in the **Objects** tab and use **Change institution** (see [Work on several objects at once](Objects#work-on-several-objects-at-once)). It's also a good idea to make a back-up of your project first. See [Project settings](Project-settings).
 
 ---
 

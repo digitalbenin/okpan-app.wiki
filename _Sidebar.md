@@ -24,7 +24,16 @@
 - [Link a media file to an object](Institutions#link-a-media-file-to-an-object)
 - [Edit or delete an institution](Institutions#edit-or-delete-an-institution)
 
-**Objects** *(soon)*
+**Objects**
+- [What is an object?](Objects#what-is-an-object)
+- [The Objects page](Objects#the-objects-page)
+- [Filter objects](Objects#filter-objects)
+- [Work on several objects at once](Objects#work-on-several-objects-at-once)
+- [Add an object](Objects#add-an-object)
+- [The object page](Objects#the-object-page)
+- [Draft and Completed](Objects#draft-and-completed)
+- [Add media and connections](Objects#media)
+- [Source data](Objects#source-data)
 
 **Import data and mapping** *(soon)*
 - Import data from an institution *(soon)*

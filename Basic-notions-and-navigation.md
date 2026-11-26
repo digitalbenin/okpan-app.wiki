@@ -50,7 +50,7 @@ The side menu on the left is divided into four groups.
 
 - **Overview**: the summary page of the project (see below).
 - **Institutions**: the museums, archives and libraries where objects are held. Each institution keeps its own objects, media and import settings together. See [Institutions](Institutions).
-- **Objects**: all the objects in your project. See [Objects](Objects).
+- **Objects**: all the objects in your project, from every institution. You can search, sort and filter them. See [Objects](Objects).
 - **Connections**: the knowledge you link to objects, such as Indigenous designations, oral histories and cultural context. See [Connections](Connections).
 
 ### Add content
@@ -58,7 +58,7 @@ The side menu on the left is divided into four groups.
 Quick actions to add new content to the project:
 
 - **Add institution**: add a new institution. See [Add an institution](Institutions#add-an-institution).
-- **Add object**: add a single object by hand.
+- **Add object**: add a single object by hand. See [Add an object](Objects#add-an-object).
 - **Import data**: add many objects at once from a file. See [Import data and mapping](Import-data-and-mapping).
 - **Import media**: add images and other media files.
 
@@ -100,7 +100,7 @@ The Overview gives you a quick picture of the whole project.
 
 The four cards at the top count what is in the project:
 
-- **Objects**: how many objects the project has. Underneath, you see what percentage of them are **completed**. Every object starts as a **Draft**. You mark it as completed when its information is ready. See [Objects](Objects).
+- **Objects**: how many objects the project has. Underneath, you see what percentage of them are **completed**. Every object starts as a **Draft**. You mark it as completed when its information is ready. See [Draft and Completed](Objects#draft-and-completed).
 - **Media files**: how many images and other media files the project has. Underneath, Ọkpan tells you whether they are all linked to an object. If some aren't, see [Link a media file to an object](Institutions#link-a-media-file-to-an-object). In other parts of Ọkpan, media files are also called **assets**.
 - **Institutions**: how many institutions the project has.
 - **Relations**: how many links there are between objects and connections.
