@@ -6,9 +6,9 @@
 
 **[Getting started](Getting-started)**
 - [Create a new project](Getting-started#create-a-new-project)
-- Import a project *(soon)*
-- Join a project *(soon)*
-- Download a sample project *(soon)*
+- [Import a project](Getting-started#import-a-project)
+- [Join a project](Getting-started#join-a-project)
+- [Download a sample project](Getting-started#download-a-sample-project)
 
 **Basic notions and navigation** *(soon)*
 
