@@ -95,7 +95,7 @@ To change something in the first step, click **Back**. When you are ready, click
 
 From here you can:
 
-- **Add institution**: add the museums, archives or libraries your objects come from.
+- **Add institution**: add the museums, archives or libraries your objects come from. See [Add an institution](Institutions#add-an-institution).
 - **Import data**: bring in many objects at once from a file.
 - **Connection types**: set up the topics, ideas and media you want to link to your objects.
 

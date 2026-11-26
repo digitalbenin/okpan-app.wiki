@@ -16,7 +16,12 @@
 - [The side menu](Basic-notions-and-navigation#the-side-menu)
 - [The Overview page](Basic-notions-and-navigation#the-overview-page)
 
-**Institutions** *(soon)*
+**[Institutions](Institutions)**
+- [What is an institution?](Institutions#what-is-an-institution)
+- [The Institutions page](Institutions#the-institutions-page)
+- [Add an institution](Institutions#add-an-institution)
+- [The institution page](Institutions#the-institution-page)
+- [Edit or delete an institution](Institutions#edit-or-delete-an-institution)
 
 **Objects** *(soon)*
 

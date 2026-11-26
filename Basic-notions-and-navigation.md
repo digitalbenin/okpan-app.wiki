@@ -49,7 +49,7 @@ The side menu on the left is divided into four groups.
 ### Your content
 
 - **Overview**: the summary page of the project (see below).
-- **Institutions**: the museums, archives and libraries where objects are held. See [Institutions](Institutions).
+- **Institutions**: the museums, archives and libraries where objects are held. Each institution keeps its own objects, media and import settings together. See [Institutions](Institutions).
 - **Objects**: all the objects in your project. See [Objects](Objects).
 - **Connections**: the knowledge you link to objects, such as Indigenous designations, oral histories and cultural context. See [Connections](Connections).
 
@@ -57,7 +57,7 @@ The side menu on the left is divided into four groups.
 
 Quick actions to add new content to the project:
 
-- **Add institution**: add a new institution.
+- **Add institution**: add a new institution. See [Add an institution](Institutions#add-an-institution).
 - **Add object**: add a single object by hand.
 - **Import data**: add many objects at once from a file. See [Import data and mapping](Import-data-and-mapping).
 - **Import media**: add images and other media files.
