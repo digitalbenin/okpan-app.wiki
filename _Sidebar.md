@@ -1,24 +1,24 @@
 **[Home](Home)**
 
-**[Introduction](Introduction)**
+**Introduction**
 - [What is Ọkpan?](Introduction#what-is-ọkpan)
 - [About the project](Introduction#about-the-project)
 - [Where your data is stored](Introduction#where-your-data-is-stored-and-how-collaboration-works)
 - [Download and install](Introduction#download-and-install)
 
-**[Getting started](Getting-started)**
+**Getting started**
 - [Create a new project](Getting-started#create-a-new-project)
 - [Import a project](Getting-started#import-a-project)
 - [Join a project](Getting-started#join-a-project)
 - [Download a sample project](Getting-started#download-a-sample-project)
 
-**[Basic notions and navigation](Basic-notions-and-navigation)**
+**Basic notions and navigation**
 - [The project menu](Basic-notions-and-navigation#the-project-menu)
 - [Data editor and Website preview](Basic-notions-and-navigation#data-editor-and-website-preview)
 - [The side menu](Basic-notions-and-navigation#the-side-menu)
 - [The Overview page](Basic-notions-and-navigation#the-overview-page)
 
-**[Institutions](Institutions)**
+**Institutions**
 - [What is an institution?](Institutions#what-is-an-institution)
 - [The Institutions page](Institutions#the-institutions-page)
 - [Add an institution](Institutions#add-an-institution)
