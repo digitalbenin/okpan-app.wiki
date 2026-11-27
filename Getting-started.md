@@ -63,7 +63,7 @@ Fields marked with an asterisk (*) are required. The **Next** button only become
 
 ![Project details, filled in](images/create-project-03-project-details-filled.png)
 
-> **About languages:** the default language can't be changed once the project is created. You can add other languages to your project later.
+> **About languages:** the default language can't be changed once the project is created. You can add other languages to your project later. See [Add a language](Project-settings#add-a-language).
 
 Click **Next**.
 
@@ -76,7 +76,7 @@ The second step is **Sharing and security**. Here you decide who can work on the
 **Do you want to make a collaborative project?**
 
 - **Yes**: other people can join the project and work on it with you. This is the default.
-- **No**: the project is only for you, and the password options disappear. You can make it collaborative later.
+- **No**: the project is only for you, and the password options disappear. You can make it collaborative later in [Share project](Project-settings#share-project).
 
 **Use password** (only for collaborative projects)
 

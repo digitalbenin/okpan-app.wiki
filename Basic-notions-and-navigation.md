@@ -66,9 +66,9 @@ Quick actions to add new content to the project:
 
 Everything you need to share your work outside Ọkpan:
 
-- **Website settings**: choose how your website looks and what it shows.
-- **Export website**: save the website so it can be put online.
-- **Export data**: save your data as a file that others can reuse.
+- **Website settings**: the website's title, description, logo, and which objects it shows. See [Website settings](Publish-your-work#website-settings).
+- **Export website**: create the files of the website, ready to put online. See [Export website](Publish-your-work#export-website).
+- **Export data**: save your data as a CSV, JSON or SQL file that others can reuse. See [Export data](Publish-your-work#export-data).
 
 See [Publish your work](Publish-your-work).
 
@@ -78,17 +78,15 @@ Click **Object fields** or **Project settings** to open their options.
 
 **Object fields**: the information each object can have. See [Object fields](Object-fields).
 
-- **Mapping fields**: the standard fields Ọkpan uses to describe objects.
-- **Custom fields**: extra fields you add to describe your objects.
-
-<!-- TO CHECK: confirm the one-line descriptions of Mapping fields and Custom fields -->
+- **Mapping fields**: the shared fields that institutions' data is matched to when you import it. See [Mapping fields](Object-fields#mapping-fields).
+- **Custom fields**: your own extra text fields, for information the institutions' data doesn't include. See [Custom fields](Object-fields#custom-fields).
 
 **Project settings**: settings for the whole project. See [Project settings](Project-settings).
 
-- **General settings**: the main settings of the project.
-- **Share project**: make the project collaborative, get the sharing ID and manage the password.
-- **Export project**: save the whole project as a file, for example to move it to another computer.
-- **Back-ups**: keep safety copies of your project.
+- **General settings**: the project's title, description and languages.
+- **Share project**: make the project multi-user, get the project link and manage the password.
+- **Export project**: save the whole project as a .dctx file, for example to keep a copy or move it to another computer.
+- **Back-ups**: automatic and manual snapshots of your project, to go back if something goes wrong.
 
 ---
 

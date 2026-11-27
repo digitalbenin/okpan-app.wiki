@@ -161,7 +161,7 @@ The status helps you and your team keep track of the work: on the Objects page y
 
 To change the status of many objects at once, see [Work on several objects at once](#work-on-several-objects-at-once).
 
-The status also matters when you publish: in **Website settings** you can choose what to publish, for example leaving out the drafts. See [Publish your work](Publish-your-work).
+The status also matters when you publish: in **Website settings** you can choose what to publish, for example leaving out the drafts. See [Choose what to publish](Publish-your-work#choose-what-to-publish).
 
 ### Basic info
 
@@ -204,7 +204,7 @@ To remove a connection from the object, click **×** next to it.
 
 ![Custom fields](images/objects-12-custom-fields.png)
 
-To create or change custom fields, see [Object fields](Object-fields).
+To create or change custom fields, see [Custom fields](Object-fields#custom-fields).
 
 ### Source data
 

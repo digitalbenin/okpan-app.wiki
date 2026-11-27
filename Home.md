@@ -17,13 +17,13 @@ Bring in records from spreadsheets and museum database exports, in CSV, TSV, Exc
 Standard classification systems are usually built without the knowledge of the communities objects come from. **Connections** let you attach Indigenous designations, oral histories and cultural context directly to an object: knowledge that doesn't need to fit into someone else's system to count. See [Connections](Connections).
 
 **Build your catalogue, publish it online**
-Turn your records into a structured catalogue and publish it as a website that others can browse, search and cite. No separate web project needed. See [Publish your work](Publish-your-work).
+Turn your records into a structured catalogue and publish it as a website that others can browse, search and cite. No separate web project needed. See [what the website looks like](The-published-website) and [how to publish it](Publish-your-work), including [how to put it online](Publish-your-work#put-the-website-online).
 
 **Offline-first, built for collaboration**
 Work on your catalogue without an internet connection when you need to. Then sync and work together with partner institutions, researchers and communities when you're back online. See [Where your data is stored and how collaboration works](#where-your-data-is-stored-and-how-collaboration-works).
 
 **Publish enriched, open datasets**
-Share your enriched collection as structured, reusable data, so the knowledge you've gathered can support research elsewhere. See [Publish your work](Publish-your-work).
+Share your enriched collection as structured, reusable data, so the knowledge you've gathered can support research elsewhere. See [Export data](Publish-your-work#export-data).
 
 ---
 
@@ -51,7 +51,7 @@ When you make a project **collaborative**, other people can join it using the pr
 
 To connect collaborators, Ọkpan uses its own sharing server. Teams that prefer can use their own server instead. See [Use dedicated sharing server](Getting-started#use-dedicated-sharing-server).
 
-> **Keep a copy safe:** because your project lives on your computer, it's a good idea to export it or make regular back-ups. See [Project settings](Project-settings).
+> **Keep a copy safe:** because your project lives on your computer, it's a good idea to [export it](Project-settings#export-project) or make regular [back-ups](Project-settings#back-ups).
 
 <!-- TO CHECK: confirm how storage and sync work: is data stored only on each person's computer (no copy on a server)? Is the sync peer-to-peer, with the sharing server only connecting people? Does a collaborator need to be online at the same time to receive changes? -->
 

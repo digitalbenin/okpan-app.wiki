@@ -232,7 +232,7 @@ When you click **Delete**, Ọkpan asks you to confirm and tells you exactly how
 
 To go ahead, type the institution's name exactly as it appears, then click **Confirm and delete**. Click **Cancel** to keep the institution.
 
-> **Want to keep some of the objects?** Move them to another institution before deleting: select them in the **Objects** tab and use **Change institution** (see [Work on several objects at once](Objects#work-on-several-objects-at-once)). It's also a good idea to make a back-up of your project first. See [Project settings](Project-settings).
+> **Want to keep some of the objects?** Move them to another institution before deleting: select them in the **Objects** tab and use **Change institution** (see [Work on several objects at once](Objects#work-on-several-objects-at-once)). It's also a good idea to make a back-up of your project first. See [Back-ups](Project-settings#back-ups).
 
 ---
 
