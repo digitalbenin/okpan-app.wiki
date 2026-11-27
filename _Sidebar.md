@@ -15,6 +15,7 @@
 - [Data editor and Website preview](Basic-notions-and-navigation#data-editor-and-website-preview)
 - [The side menu](Basic-notions-and-navigation#the-side-menu)
 - [The Overview page](Basic-notions-and-navigation#the-overview-page)
+- [Key concepts](Basic-notions-and-navigation#key-concepts)
 
 **Institutions**
 - [What is an institution?](Institutions#what-is-an-institution)

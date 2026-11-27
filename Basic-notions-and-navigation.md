@@ -129,4 +129,35 @@ This is especially useful when you work with other people, because you can see w
 
 ---
 
+## Key concepts
+
+The main words used in Ọkpan and in this guide, in alphabetical order.
+
+| Word | What it means |
+|---|---|
+| **Back-up (snapshot)** | A copy of the project at a certain moment, kept inside Ọkpan, that you can go back to. See [Back-ups](Project-settings#back-ups). |
+| **Completed** | The status of an object whose information is ready. See [Draft and Completed](Objects#draft-and-completed). |
+| **Connection** | A piece of knowledge, such as an Indigenous designation, a place or a person, recorded once and linked to all the objects it concerns. See [Connections](Connections#what-is-a-connection). |
+| **Connection type** | A group of connections of the same kind, for example *Edo Designation*. See [Add a connection type](Connections#add-a-connection-type). |
+| **Custom field** | A text field you create yourself, for information the institutions' data doesn't include, for example *Notes*. See [Custom fields](Object-fields#custom-fields). |
+| **Data mapping** | Matching the columns of an institution's file to the fields of Ọkpan, so that information from different institutions ends up in the same place. See [Match your data](Import-data-and-mapping#3-match-your-data). |
+| **Data source** | A file of data you imported from an institution, with a record of where it came from. See [Data sources](Institutions#data-sources). |
+| **.dctx file** | The file format of an Ọkpan project, used to export, import and share whole projects. See [Export project](Project-settings#export-project). |
+| **Default language** | The main language of the project, chosen when you create it. It can't be changed, but you can add others. See [Add a language](Project-settings#add-a-language). |
+| **Draft** | The status of a new object, while its information is still being worked on. See [Draft and Completed](Objects#draft-and-completed). |
+| **Institution** | A museum, archive or library where objects are held today. Every object belongs to one. See [Institutions](Institutions). |
+| **Mapping field** | One of the shared fields of Ọkpan, such as *material* or *date made*, that institutions' data is matched to. See [Mapping fields](Object-fields#mapping-fields). |
+| **Mapping template** | A saved data mapping, reused when you import data from the same institution again. See [Data mapping](Institutions#data-mapping). |
+| **Media (assets)** | Images and other files linked to objects. See [Link a media file to an object](Institutions#link-a-media-file-to-an-object). |
+| **Multi-user project** | A project shared with other people, who can work on it at the same time. See [Share project](Project-settings#share-project). |
+| **Object** | A cultural item you are researching and documenting. See [Objects](Objects#what-is-an-object). |
+| **Object identifier** | The field that gives each object a unique code, such as its inventory number. Ọkpan uses it to tell objects apart. See [Choose your object identifier](Import-data-and-mapping#4-choose-your-object-identifier). |
+| **Project** | Your workspace in Ọkpan, with all its institutions, objects, connections and settings. See [Getting started](Getting-started). |
+| **Source data** | The information about an object exactly as it came from the institution. See [Source data](Objects#source-data). |
+| **Static website** | The website Ọkpan builds from your project: a folder of files you can put online anywhere. See [Publish your work](Publish-your-work). |
+| **Visibility on website** | The setting that decides whether a field or connection type appears on the published website. See [Object fields](Object-fields) and [The published website](The-published-website). |
+| **Website preview** | A view of how the published website will look with your current data. See [Data editor and Website preview](#data-editor-and-website-preview). |
+
+---
+
 **Next step:** [Institutions](Institutions)
