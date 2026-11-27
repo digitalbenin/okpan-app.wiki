@@ -42,7 +42,12 @@
 - [Choose the object identifier](Import-data-and-mapping#4-choose-your-object-identifier)
 - [Import media](Import-data-and-mapping#import-media)
 
-**Connections** *(soon)*
+**Connections**
+- [What is a connection?](Connections#what-is-a-connection)
+- [Add a connection type](Connections#add-a-connection-type)
+- [Add a connection](Connections#add-a-connection)
+- [Link objects to a connection](Connections#link-objects-to-a-connection)
+- [Import connections](Connections#import-connections)
 
 **Publish your work**
 - [The published website](The-published-website)

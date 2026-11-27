@@ -97,7 +97,7 @@ From here you can:
 
 - **Add institution**: add the museums, archives or libraries your objects come from. See [Add an institution](Institutions#add-an-institution).
 - **Import data**: bring in many objects at once from a file. See [Import data and mapping](Import-data-and-mapping).
-- **Connection types**: set up the topics, ideas and media you want to link to your objects.
+- **Connection types**: set up the kinds of knowledge you want to link to your objects, such as Indigenous designations, places or people. See [Add a connection type](Connections#add-a-connection-type).
 
 > **Start with an institution.** Ọkpan recommends adding at least one institution first. **Import data** stays greyed out until you do, because every object has to belong to an institution.
 
